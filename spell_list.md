@@ -11,7 +11,7 @@ Level 2 Evocation (Wizard)
 
 A shimmering green arrow streaks toward a target within range and bursts in a spray of acid. Make a ranged spell attack against the target. On a hit, the target takes 4d4 Acid damage and 2d4 Acid damage at the end of its next turn. On a miss, the arrow splashes the target with acid for half as much of the initial damage only.
 
-***Using a Higher-Level Spell Slot***. The damage (both initial and later) increases by 1d4 for each spell slot level above 2.
+***Using a Higher-Level Spell Slot.*** The damage (both initial and later) increases by 1d4 for each spell slot level above 2.
 
 ### Acid Splash
 
@@ -24,7 +24,7 @@ Evocation Cantrip (Sorcerer, Wizard)
 
 You create an acidic bubble at a point within range, where it explodes in a 5-foot-radius Sphere. Each creature in that Sphere must succeed on a Dexterity saving throw or take 1d6 Acid damage.
 
-***Cantrip Upgrade***. The damage increases by 1d6 when you reach levels 5 (2d6), 11 (3d6), and 17 (4d6).
+***Cantrip Upgrade.*** The damage increases by 1d6 when you reach levels 5 (2d6), 11 (3d6), and 17 (4d6).
 
 ### Aid
 
@@ -37,7 +37,7 @@ Level 2 Abjuration (Bard, Cleric, Druid, Paladin, Ranger)
 
 Choose up to three creatures within range. Each target's Hit Point maximum and current Hit Points increase by 5 for the duration.
 
-***Using a Higher-Level Spell Slot***. Each target's Hit Points increase by 5 for each spell slot level above 2.
+***Using a Higher-Level Spell Slot.*** Each target's Hit Points increase by 5 for each spell slot level above 2.
 
 ### Alarm
 
@@ -81,7 +81,7 @@ Level 1 Enchantment (Bard, Druid, Ranger)
 
 Target a Beast that you can see within range. The target must succeed on a Wisdom saving throw or have the Charmed condition for the duration. If you or one of your allies deals damage to the target, the spells ends.
 
-***Using a Higher-Level Spell Slot***. You can target one additional Beast for each spell slot level above 1.
+***Using a Higher-Level Spell Slot.*** You can target one additional Beast for each spell slot level above 1.
 
 ### Animal Messenger
 
@@ -96,7 +96,7 @@ A Tiny Beast of your choice that you can see within range must succeed on a Char
 
 When the Beast arrives, it delivers your message to the creature that you described, mimicking your communication. If the Beast doesn't reach its destination before the spell ends, the message is lost, and the Beast returns to where you cast the spell.
 
-***Using a Higher-Level Spell Slot***. The spell's duration increases by 48 hours for each spell slot level above 2.
+***Using a Higher-Level Spell Slot.*** The spell's duration increases by 48 hours for each spell slot level above 2.
 
 ### Animal Shapes
 
@@ -128,7 +128,7 @@ On each of your turns, you can take a Bonus Action to mentally command any creat
 
 The creature is under your control for 24 hours, after which it stops obeying any command you've given it. To maintain control of the creature for another 24 hours, you must cast this spell on the creature again before the current 24-hour period ends. This use of the spell reasserts your control over up to four creatures you have animated with this spell rather than animating a new creature.
 
-***Using a Higher-Level Spell Slot***. You animate or reassert control over two additional Undead creatures for each spell slot level above 3. Each of the creatures must come from a different corpse or pile of bones.
+***Using a Higher-Level Spell Slot.*** You animate or reassert control over two additional Undead creatures for each spell slot level above 3. Each of the creatures must come from a different corpse or pile of bones.
 
 ### Animate Objects
 
@@ -145,7 +145,7 @@ Each target animates, sprouts legs, and becomes a Construct that uses the Animat
 
 Until the spell ends, you can take a Bonus Action to mentally command any creature you made with this spell if the creature is within 500 feet of you (if you control multiple creatures, you can command any of them at the same time, issuing the same command to each one). If you issue no commands, the creature takes the Dodge action and moves only to avoid harm. When the creature drops to 0 Hit Points, it reverts to its object form, and any remaining damage carries over to that form.
 
-***Using a Higher-Level Spell Slot***. The creature's Slam damage increases by 1d4 (Medium or smaller), 1d6 (Large), or 1d12 (Huge) for each spell slot level above 5.
+***Using a Higher-Level Spell Slot.*** The creature's Slam damage increases by 1d4 (Medium or smaller), 1d6 (Large), or 1d12 (Huge) for each spell slot level above 5.
 
 ##### Animated Object
 
@@ -249,7 +249,7 @@ When you cast the spell and as a Bonus Action on your later turns, you can move 
 - Grasping Hand. The hand attempts to grapple a Huge or smaller creature within 5 feet of it. The target must succeed on a Dexterity saving throw, or the target has the Grappled condition, with an escape DC equal to your spell save DC. While the hand grapples the target, you can take a Bonus Action to cause the hand to crush it, dealing Bludgeoning damage to the target equal to 4d6 plus your spellcasting ability modifier.
 - Interposing Hand. The hand grants you Half Cover against attacks and other effects that originate from its space or that pass through it. In addition, its space counts as Difficult Terrain for your enemies.
 
-***Using a Higher-Level Spell Slot***. The damage of the Clenched Fist increases by 2d8 and the damage of the Grasping Hand increases by 2d6 for each spell slot level above 5.
+***Using a Higher-Level Spell Slot.*** The damage of the Clenched Fist increases by 2d8 and the damage of the Grasping Hand increases by 2d6 for each spell slot level above 5.
 
 ### Arcane Lock
 
@@ -290,7 +290,7 @@ With a touch, you place an illusion on a willing creature or an object that isn'
 
 Mask (Creature). Choose a creature type other than the target's actual type. Spells and other magical effects treat the target as if it were a creature of the chosen type.
 
-False Aura (Object). You change the way the target appears to spells and magical effects that detect magical auras, such as Detect Magic . You can make a nonmagical object appear magical, make a magic item appear nonmagical, or change the object's aura so that it appears to belong to a school of magic you choose.
+False Aura (Object). You change the way the target appears to spells and magical effects that detect magical auras, such as Detect Magic. You can make a nonmagical object appear magical, make a magic item appear nonmagical, or change the object's aura so that it appears to belong to a school of magic you choose.
 
 ### Astral Projection
 
@@ -322,7 +322,7 @@ Level 2 Divination (Cleric, Druid, Wizard)
 
 You receive an omen from an otherworldly entity about the results of a course of action that you plan to take within the next 30 minutes. The GM chooses the omen from the Omens table.
 
-##### Omens
+**Omens**
 
 | Omen         | For Results That Will Be…   |
 |--------------|-----------------------------|
@@ -370,7 +370,7 @@ Level 1 Enchantment (Bard, Cleric, Warlock)
 
 Up to three creatures of your choice that you can see within range must each make a Charisma saving throw. Whenever a target that fails this save makes an attack roll or a saving throw before the spell ends, the target must subtract 1d4 from the attack roll or save.
 
-***Using a Higher-Level Spell Slot***. You can target one additional creature for each spell slot level above 1.
+***Using a Higher-Level Spell Slot.*** You can target one additional creature for each spell slot level above 1.
 
 ### Banishment
 
@@ -385,7 +385,7 @@ One creature that you can see within range must succeed on a Charisma saving thr
 
 If the target is an Aberration, a Celestial, an Elemental, a Fey, or a Fiend, the target doesn't return if the spell lasts for 1 minute. The target is instead transported to a random location on a plane (GM's choice) associated with its creature type.
 
-***Using a Higher-Level Spell Slot***. You can target one additional creature for each spell slot level above 4.
+***Using a Higher-Level Spell Slot.*** You can target one additional creature for each spell slot level above 4.
 
 ### Barkskin
 
@@ -420,7 +420,7 @@ Level 8 Enchantment (Bard, Druid, Warlock, Wizard)
 
 You blast the mind of a creature that you can see within range. The target makes an Intelligence saving throw.
 
-On a failed save, the target takes 10d12 Psychic damage and can't cast spells or take the Magic action. At the end of every 30 days, the target repeats the save, ending the effect on a success. The effect can also be ended by the Greater Restoration , Heal , or Wish spell.
+On a failed save, the target takes 10d12 Psychic damage and can't cast spells or take the Magic action. At the end of every 30 days, the target repeats the save, ending the effect on a success. The effect can also be ended by the Greater Restoration, Heal, or Wish spell.
 
 On a successful save, the target takes half as much damage only.
 
@@ -441,7 +441,7 @@ You touch a creature, which must succeed on a Wisdom saving throw or become curs
 
 - If you deal damage to the target with an attack roll or a spell, the target takes an extra 1d8 Necrotic damage.
 
-***Using a Higher-Level Spell Slot***. If you cast this spell using a level 4 spell slot, you can maintain Concentration on it for up to 10 minutes. If you use a level 5+ spell slot, the spell doesn't require Concentration, and the duration becomes 8 hours (level 5-6 slot) or 24 hours (level 7-8 slot). If you use a level 9 spell slot, the spell lasts until dispelled.
+***Using a Higher-Level Spell Slot.*** If you cast this spell using a level 4 spell slot, you can maintain Concentration on it for up to 10 minutes. If you use a level 5+ spell slot, the spell doesn't require Concentration, and the duration becomes 8 hours (level 5-6 slot) or 24 hours (level 7-8 slot). If you use a level 9 spell slot, the spell lasts until dispelled.
 
 ### Black Tentacles
 
@@ -482,7 +482,7 @@ Level 1 Enchantment (Cleric, Paladin)
 
 You bless up to three creatures within range. Whenever a target makes an attack roll or a saving throw before the spell ends, the target adds 1d4 to the attack roll or save.
 
-***Using a Higher-Level Spell Slot***. You can target one additional creature for each spell slot level above 1.
+***Using a Higher-Level Spell Slot.*** You can target one additional creature for each spell slot level above 1.
 
 ### Blight
 
@@ -497,7 +497,7 @@ A creature that you can see within range makes a Constitution saving throw, taki
 
 Alternatively, target a nonmagical plant that isn't a creature, such as a tree or shrub. It doesn't make a save; it simply withers and dies.
 
-***Using a Higher-Level Spell Slot***. The damage increases by 1d8 for each spell slot level above 4.
+***Using a Higher-Level Spell Slot.*** The damage increases by 1d8 for each spell slot level above 4.
 
 ### Blindness/Deafness
 
@@ -510,7 +510,7 @@ Level 2 Transmutation (Bard, Cleric, Sorcerer, Wizard)
 
 One creature that you can see within range must succeed on a Constitution saving throw, or it has the Blinded or Deafened condition (your choice) for the duration. At the end of each of its turns, the target repeats the save, ending the spell on itself on a success.
 
-***Using a Higher-Level Spell Slot***. You can target one additional creature for each spell slot level above 2.
+***Using a Higher-Level Spell Slot.*** You can target one additional creature for each spell slot level above 2.
 
 ### Blink
 
@@ -549,7 +549,7 @@ A thin sheet of flames shoots forth from you. Each creature in a 15-foot Cone ma
 
 Flammable objects in the Cone that aren't being worn or carried start burning.
 
-***Using a Higher-Level Spell Slot***. The damage increases by 1d6 for each spell slot level above 1.
+***Using a Higher-Level Spell Slot.*** The damage increases by 1d6 for each spell slot level above 1.
 
 ### Call Lightning
 
@@ -568,7 +568,7 @@ Until the spell ends, you can take a Magic action to call down lightning in that
 
 If you're outdoors in a storm when you cast this spell, the spell gives you control over that storm instead of creating a new one. Under such conditions, the spell's damage increases by 1d10.
 
-***Using a Higher-Level Spell Slot***. The damage increases by 1d10 for each spell slot level above 3.
+***Using a Higher-Level Spell Slot.*** The damage increases by 1d10 for each spell slot level above 3.
 
 ### Calm Emotions
 
@@ -597,7 +597,7 @@ You launch a lightning bolt toward a target you can see within range. Three bolt
 
 Each target makes a Dexterity saving throw, taking 10d8 Lightning damage on a failed save or half as much damage on a successful one.
 
-***Using a Higher-Level Spell Slot***. One additional bolt leaps from the first target to another target for each spell slot level above 6.
+***Using a Higher-Level Spell Slot.*** One additional bolt leaps from the first target to another target for each spell slot level above 6.
 
 ### Charm Monster
 
@@ -610,7 +610,7 @@ Level 4 Enchantment (Bard, Druid, Sorcerer, Warlock, Wizard)
 
 One creature you can see within range makes a Wisdom saving throw. It does so with Advantage if you or your allies are fighting it. On a failed save, the target has the Charmed condition until the spell ends or until you or your allies damage it. The Charmed creature is Friendly to you. When the spell ends, the target knows it was Charmed by you.
 
-***Using a Higher-Level Spell Slot***. You can target one additional creature for each spell slot level above 4.
+***Using a Higher-Level Spell Slot.*** You can target one additional creature for each spell slot level above 4.
 
 ### Charm Person
 
@@ -623,7 +623,7 @@ Level 1 Enchantment (Bard, Druid, Sorcerer, Warlock, Wizard)
 
 One Humanoid you can see within range makes a Wisdom saving throw. It does so with Advantage if you or your allies are fighting it. On a failed save, the target has the Charmed condition until the spell ends or until you or your allies damage it. The Charmed creature is Friendly to you. When the spell ends, the target knows it was Charmed by you.
 
-***Using a Higher-Level Spell Slot***. You can target one additional creature for each spell slot level above 1.
+***Using a Higher-Level Spell Slot.*** You can target one additional creature for each spell slot level above 1.
 
 ### Chill Touch
 
@@ -636,7 +636,7 @@ Necromancy Cantrip (Sorcerer, Warlock, Wizard)
 
 Channeling the chill of the grave, make a melee spell attack against a target within reach. On a hit, the target takes 1d10 Necrotic damage, and it can't regain Hit Points until the end of your next turn.
 
-***Cantrip Upgrade***. The damage increases by 1d10 when you reach levels 5 (2d10), 11 (3d10), and 17 (4d10).
+***Cantrip Upgrade.*** The damage increases by 1d10 when you reach levels 5 (2d10), 11 (3d10), and 17 (4d10).
 
 ### Chromatic Orb
 
@@ -651,7 +651,7 @@ You hurl an orb of energy at a target within range. Choose Acid, Cold, Fire, Lig
 
 If you roll the same number on two or more of the d8s, the orb leaps to a different target of your choice within 30 feet of the target. Make an attack roll against the new target, and make a new damage roll. The orb can't leap again unless you cast the spell with a level 2+ spell slot.
 
-***Using a Higher-Level Spell Slot***. The damage increases by 1d8 for each spell slot level above 1. The orb can leap a maximum number of times equal to the level of the slot expended, and a creature can be targeted only once by each casting of this spell.
+***Using a Higher-Level Spell Slot.*** The damage increases by 1d8 for each spell slot level above 1. The orb can leap a maximum number of times equal to the level of the slot expended, and a creature can be targeted only once by each casting of this spell.
 
 ### Circle of Death
 
@@ -664,7 +664,7 @@ Level 6 Necromancy (Sorcerer, Warlock, Wizard)
 
 Negative energy ripples out in a 60-foot-radius Sphere from a point you choose within range. Each creature in that area makes a Constitution saving throw, taking 8d8 Necrotic damage on a failed save or half as much damage on a successful one.
 
-***Using a Higher-Level Spell Slot***. The damage increases by 2d8 for each spell slot level above 6.
+***Using a Higher-Level Spell Slot.*** The damage increases by 2d8 for each spell slot level above 6.
 
 ### Clairvoyance
 
@@ -703,13 +703,13 @@ Level 5 Conjuration (Sorcerer, Wizard)
 **Components:** V, S
 **Duration:** Concentration, up to 10 minutes
 
-You create a 20-foot-radius Sphere of yellow-green fog centered on a point within range. The fog lasts for the duration or until strong wind (such as the one created by Gust of Wind ) disperses it, ending the spell. Its area is Heavily Obscured.
+You create a 20-foot-radius Sphere of yellow-green fog centered on a point within range. The fog lasts for the duration or until strong wind (such as the one created by Gust of Wind) disperses it, ending the spell. Its area is Heavily Obscured.
 
 Each creature in the Sphere makes a Constitution saving throw, taking 5d8 Poison damage on a failed save or half as much damage on a successful one. A creature must also make this save when the Sphere moves into its space and when it enters the Sphere or ends its turn there. A creature makes this save only once per turn.
 
 The Sphere moves 10 feet away from you at the start of each of your turns.
 
-***Using a Higher-Level Spell Slot***. The damage increases by 1d8 for each spell slot level above 5.
+***Using a Higher-Level Spell Slot.*** The damage increases by 1d8 for each spell slot level above 5.
 
 ### Color Spray
 
@@ -739,7 +739,7 @@ You speak a one-word command to a creature you can see within range. The target 
 - Grovel. The target has the Prone condition and then ends its turn.
 - Halt. On its turn, the target doesn't move and takes no action or Bonus Action.
 
-***Using a Higher-Level Spell Slot***. You can affect one additional creature for each spell slot level above 1.
+***Using a Higher-Level Spell Slot.*** You can affect one additional creature for each spell slot level above 1.
 
 ### Commune
 
@@ -812,7 +812,7 @@ Level 5 Evocation (Druid, Sorcerer, Wizard)
 
 You unleash a blast of cold air. Each creature in a 60-foot Cone originating from you makes a Constitution saving throw, taking 8d8 Cold damage on a failed save or half as much damage on a successful one. A creature killed by this spell becomes a frozen statue until it thaws.
 
-***Using a Higher-Level Spell Slot***. The damage increases by 1d8 for each spell slot level above 5.
+***Using a Higher-Level Spell Slot.*** The damage increases by 1d8 for each spell slot level above 5.
 
 ### Confusion
 
@@ -825,16 +825,16 @@ Level 4 Enchantment (Bard, Druid, Sorcerer, Wizard)
 
 Each creature in a 10-foot-radius Sphere centered on a point you choose within range must succeed on a Wisdom saving throw, or that target can't take Bonus Actions or Reactions and must roll 1d10 at the start of each of its turns to determine its behavior for that turn, consulting the table below.
 
-##### 1d10 Behavior for the Turn
-
-- 1 The target doesn't take an action, and it uses all its movement to move. Roll 1d4 for the direction: 1, north; 2, east; 3, south; or 4, west.
-- 2-6 The target doesn't move or take actions.
-- 7-8 The target doesn't move, and it takes the Attack action to make one melee attack against a random creature within reach. If none are within reach, the target takes no action.
-- 9-10 The target chooses its behavior.
+| 1d10 | Behavior for the Turn                                                                                                                                                          |
+|------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| 1    | The target doesn't take an action, and it uses all its movement to move. Roll 1d4 for the direction: 1, north; 2, east; 3, south; or 4, west.                                  |
+| 2-6  | The target doesn't move or take actions.                                                                                                                                       |
+| 7-8  | The target doesn't move, and it takes the Attack action to make one melee attack against a random creature within reach. If none are within reach, the target takes no action. |
+| 9-10 | The target chooses its behavior.                                                                                                                                               |
 
 At the end of each of its turns, an affected target repeats the save, ending the spell on itself on a success.
 
-***Using a Higher-Level Spell Slot***. The Sphere's radius increases by 5 feet for each spell slot level above 4.
+***Using a Higher-Level Spell Slot.*** The Sphere's radius increases by 5 feet for each spell slot level above 4.
 
 ### Conjure Animals
 
@@ -851,7 +851,7 @@ You have Advantage on Strength saving throws while you're within 5 feet of the p
 
 Whenever the pack moves within 10 feet of a creature you can see and whenever a creature you can see enters a space within 10 feet of the pack or ends its turn there, you can force that creature to make a Dexterity saving throw. On a failed save, the creature takes 3d10 Slashing damage. A creature makes this save only once per turn.
 
-***Using a Higher-Level Spell Slot***. The damage increases by 1d10 for each spell slot level above 3.
+***Using a Higher-Level Spell Slot.*** The damage increases by 1d10 for each spell slot level above 3.
 
 ### Conjure Celestial
 
@@ -872,7 +872,7 @@ Until the spell ends, Bright Light fills the Cylinder, and when you move on your
 
 Whenever the Cylinder moves into the space of a creature you can see and whenever a creature you can see enters the Cylinder or ends its turn there, you can bathe it in one of the lights. A creature can be affected by this spell only once per turn.
 
-***Using a Higher-Level Spell Slot***. The healing and damage increase by 1d12 for each spell slot level above 7.
+***Using a Higher-Level Spell Slot.*** The healing and damage increase by 1d12 for each spell slot level above 7.
 
 ### Conjure Elemental
 
@@ -889,7 +889,7 @@ Whenever a creature you can see enters the spirit's space or starts its turn wit
 
 On a failed save, the target takes 4d8 damage of the spirit's type. On a successful save, the target isn't Restrained by the spirit.
 
-***Using a Higher-Level Spell Slot***. The damage increases by 1d8 for each spell slot level above 5.
+***Using a Higher-Level Spell Slot.*** The damage increases by 1d8 for each spell slot level above 5.
 
 ### Conjure Fey
 
@@ -904,7 +904,7 @@ You conjure a Medium spirit from the Feywild in an unoccupied space you can see 
 
 As a Bonus Action on your later turns, you can teleport the spirit to an unoccupied space you can see within 30 feet of the space it left and make the attack against a creature within 5 feet of it.
 
-***Using a Higher-Level Spell Slot***. The damage increases by 1d12 for each spell slot level above 6.
+***Using a Higher-Level Spell Slot.*** The damage increases by 1d12 for each spell slot level above 6.
 
 ### Conjure Minor Elementals
 
@@ -919,7 +919,7 @@ You conjure spirits from the Elemental Planes that flit around you in a 15-foot 
 
 In addition, the ground in the Emanation is Difficult Terrain for your enemies.
 
-***Using a Higher-Level Spell Slot***. The damage increases by 1d8 for each spell slot level above 4.
+***Using a Higher-Level Spell Slot.*** The damage increases by 1d8 for each spell slot level above 4.
 
 ### Conjure Woodland Beings
 
@@ -934,7 +934,7 @@ You conjure nature spirits that flit around you in a 10-foot Emanation for the d
 
 In addition, you can take the Disengage action as a Bonus Action for the spell's duration.
 
-***Using a Higher-Level Spell Slot***. The damage increases by 1d8 for each spell slot level above 4.
+***Using a Higher-Level Spell Slot.*** The damage increases by 1d8 for each spell slot level above 4.
 
 ### Contact Other Plane
 
@@ -973,7 +973,7 @@ Level 6 Abjuration (Wizard)
 **Components:** V, S, M (a gem-encrusted statuette of yourself worth 1,500+ GP)
 **Duration:** 10 days
 
-Choose a spell of level 5 or lower that you can cast, that has a casting time of an action, and that can target you. You cast that spell—called the contingent spell—as part of casting Contingency , expending spell slots for both, but the contingent spell doesn't come into effect. Instead, it takes effect when a certain trigger occurs. You describe that trigger when you cast the two spells. For example, a Contingency cast with Water Breathing might stipulate that Water Breathing comes into effect when you are engulfed in water or a similar liquid.
+Choose a spell of level 5 or lower that you can cast, that has a casting time of an action, and that can target you. You cast that spell—called the contingent spell—as part of casting Contingency, expending spell slots for both, but the contingent spell doesn't come into effect. Instead, it takes effect when a certain trigger occurs. You describe that trigger when you cast the two spells. For example, a Contingency cast with Water Breathing might stipulate that Water Breathing comes into effect when you are engulfed in water or a similar liquid.
 
 The contingent spell takes effect immediately after the trigger occurs for the first time, whether or not you want it to, and then Contingency ends.
 
@@ -1026,7 +1026,7 @@ When you cast the spell, you change the current weather conditions, which are de
 
 When you change the weather conditions, find a current condition on the following tables and change its stage by one, up or down. When changing the wind, you can change its direction.
 
-##### Precipitation
+**Precipitation**
 
 |   Stage | Condition                                  |
 |---------|--------------------------------------------|
@@ -1036,7 +1036,7 @@ When you change the weather conditions, find a current condition on the followin
 |       4 | Rain, hail, or snow                        |
 |       5 | Torrential rain, driving hail, or blizzard |
 
-##### Temperature
+**Temperature**
 
 | Stage | Condition  |
 |-------|------------|
@@ -1047,7 +1047,7 @@ When you change the weather conditions, find a current condition on the followin
 | 5     | Cold       |
 | 6     | Freezing   |
 
-##### Wind
+**Wind**
 
 | Stage | Condition     |
 |-------|---------------|
@@ -1094,7 +1094,7 @@ Create Water. You create up to 10 gallons of clean water within range in an open
 
 Destroy Water. You destroy up to 10 gallons of water in an open container within range. Alternatively, you destroy fog in a 30-foot Cube within range.
 
-***Using a Higher-Level Spell Slot***. You create or destroy 10 additional gallons of water, or the size of the Cube increases by 5 feet, for each spell slot level above 1.
+***Using a Higher-Level Spell Slot.*** You create or destroy 10 additional gallons of water, or the size of the Cube increases by 5 feet, for each spell slot level above 1.
 
 ### Create Undead
 
@@ -1111,7 +1111,7 @@ As a Bonus Action on each of your turns, you can mentally command any creature y
 
 The creature is under your control for 24 hours, after which it stops obeying any command you've given it. To maintain control of the creature for another 24 hours, you must cast this spell on the creature before the current 24-hour period ends. This use of the spell reasserts your control over up to three creatures you have animated with this spell rather than animating new ones.
 
-***Using a Higher-Level Spell Slot***. If you use a level 7 spell slot, you can animate or reassert control over four Ghouls . If you use a level 8 spell slot, you can animate or reassert control over five Ghouls or two Ghasts or Wights . If you use a level 9 spell slot, you can animate or reassert control over six Ghouls , three Ghasts or Wights , or two Mummies . See 'Monsters' for these stat blocks.
+***Using a Higher-Level Spell Slot.*** If you use a level 7 spell slot, you can animate or reassert control over four Ghouls. If you use a level 8 spell slot, you can animate or reassert control over five Ghouls or two Ghasts or Wights. If you use a level 9 spell slot, you can animate or reassert control over six Ghouls, three Ghasts or Wights, or two Mummies. See 'Monsters' for these stat blocks.
 
 ### Creation
 
@@ -1126,7 +1126,7 @@ You pull wisps of shadow material from the Shadowfell to create an object within
 
 The spell's duration depends on the object's material, as shown in the Materials table. If the object is composed of multiple materials, use the shortest duration. Using any object created by this spell as another spell's Material component causes the other spell to fail.
 
-##### Materials
+**Materials**
 
 | Material              | Duration   |
 |-----------------------|------------|
@@ -1136,7 +1136,7 @@ The spell's duration depends on the object's material, as shown in the Materials
 | Gems                  | 10 minutes |
 | Adamantine or mithral | 1 minute   |
 
-***Using a Higher-Level Spell Slot***. The Cube increases by 5 feet for each spell slot level above 5.
+***Using a Higher-Level Spell Slot.*** The Cube increases by 5 feet for each spell slot level above 5.
 
 ### Cure Wounds
 
@@ -1149,7 +1149,7 @@ Level 1 Abjuration (Bard, Cleric, Druid, Paladin, Ranger)
 
 A creature you touch regains a number of Hit Points equal to 2d8 plus your spellcasting ability modifier.
 
-***Using a Higher-Level Spell Slot***. The healing increases by 2d8 for each spell slot level above 1.
+***Using a Higher-Level Spell Slot.*** The healing increases by 2d8 for each spell slot level above 1.
 
 ### Dancing Lights
 
@@ -1235,7 +1235,7 @@ If a creature touches the glowing bead before the spell ends, that creature make
 
 When the bead explodes, flammable objects in the explosion that aren't being worn or carried start burning.
 
-***Using a Higher-Level Spell Slot***. The base damage increases by 1d6 for each spell slot level above 7.
+***Using a Higher-Level Spell Slot.*** The base damage increases by 1d6 for each spell slot level above 7.
 
 ### Demiplane
 
@@ -1355,7 +1355,7 @@ A creature targeted by this spell makes a Dexterity saving throw. On a failed sa
 
 This spell automatically disintegrates a Large or smaller nonmagical object or a creation of magical force. If such a target is Huge or larger, this spell disintegrates a 10-foot-Cube portion of it.
 
-***Using a Higher-Level Spell Slot***. The damage increases by 3d6 for each spell slot level above 6.
+***Using a Higher-Level Spell Slot.*** The damage increases by 3d6 for each spell slot level above 6.
 
 ### Dispel Evil and Good
 
@@ -1383,7 +1383,7 @@ Level 3 Abjuration (Bard, Cleric, Druid, Paladin, Ranger, Sorcerer, Warlock, Wiz
 
 Choose one creature, object, or magical effect within range. Any ongoing spell of level 3 or lower on the target ends. For each ongoing spell of level 4 or higher on the target, make an ability check using your spellcasting ability (DC 10 plus that spell's level). On a successful check, the spell ends.
 
-***Using a Higher-Level Spell Slot***. You automatically end a spell on the target if the spell's level is equal to or less than the level of the spell slot you use.
+***Using a Higher-Level Spell Slot.*** You automatically end a spell on the target if the spell's level is equal to or less than the level of the spell slot you use.
 
 ### Dissonant Whispers
 
@@ -1396,7 +1396,7 @@ Level 1 Enchantment (Bard)
 
 One creature of your choice that you can see within range hears a discordant melody in its mind. The target makes a Wisdom saving throw. On a failed save, it takes 3d6 Psychic damage and must immediately use its Reaction, if available, to move as far away from you as it can, using the safest route. On a successful save, the target takes half as much damage only.
 
-***Using a Higher-Level Spell Slot***. The damage increases by 1d6 for each spell slot level above 1.
+***Using a Higher-Level Spell Slot.*** The damage increases by 1d6 for each spell slot level above 1.
 
 ### Divination
 
@@ -1433,7 +1433,7 @@ Level 1 Evocation (Paladin)
 
 The target takes an extra 2d8 Radiant damage from the attack. The damage increases by 1d8 if the target is a Fiend or an Undead.
 
-***Using a Higher-Level Spell Slot***. The damage increases by 1d8 for each spell slot level above 1.
+***Using a Higher-Level Spell Slot.*** The damage increases by 1d8 for each spell slot level above 1.
 
 ### Divine Word
 
@@ -1446,7 +1446,7 @@ Level 7 Evocation (Cleric)
 
 You utter a word imbued with power from the Upper Planes. Each creature of your choice in range makes a Charisma saving throw. On a failed save, a target that has 50 Hit Points or fewer suffers an effect based on its current Hit Points, as shown in the Divine Word Effects table. Regardless of its Hit Points, a Celestial, an Elemental, a Fey, or a Fiend target that fails its save is forced back to its plane of origin (if it isn't there already) and can't return to the current plane for 24 hours by any means short of a Wish spell.
 
-##### Divine Word Effects
+**Divine Word Effects**
 
 | Hit Points   | Effect                                                                   |
 |--------------|--------------------------------------------------------------------------|
@@ -1470,7 +1470,7 @@ You have a telepathic link with the Charmed target while the two of you are on t
 
 You can command the target to take a Reaction but must take your own Reaction to do so.
 
-***Using a Higher-Level Spell Slot***. Your Concentration can last longer with a spell slot of level 5 (up to 10 minutes), 6 (up to 1 hour), or 7+ (up to 8 hours).
+***Using a Higher-Level Spell Slot.*** Your Concentration can last longer with a spell slot of level 5 (up to 10 minutes), 6 (up to 1 hour), or 7+ (up to 8 hours).
 
 ### Dominate Monster
 
@@ -1487,7 +1487,7 @@ You have a telepathic link with the Charmed target while the two of you are on t
 
 You can command the target to take a Reaction but must take your own Reaction to do so.
 
-***Using a Higher-Level Spell Slot***. Your Concentration can last longer with a level 9 spell slot (up to 8 hours).
+***Using a Higher-Level Spell Slot.*** Your Concentration can last longer with a level 9 spell slot (up to 8 hours).
 
 ### Dominate Person
 
@@ -1504,7 +1504,7 @@ You have a telepathic link with the Charmed target while the two of you are on t
 
 You can command the target to take a Reaction but must take your own Reaction to do so.
 
-***Using a Higher-Level Spell Slot***. Your Concentration can last longer with a spell slot of level 6 (up to 10 minutes), 7 (up to 1 hour), or 8+ (up to 8 hours).
+***Using a Higher-Level Spell Slot.*** Your Concentration can last longer with a spell slot of level 6 (up to 10 minutes), 7 (up to 1 hour), or 8+ (up to 8 hours).
 
 ### Dragon's Breath
 
@@ -1517,7 +1517,7 @@ Level 2 Transmutation (Sorcerer, Wizard)
 
 You touch one willing creature, and choose Acid, Cold, Fire, Lightning, or Poison. Until the spell ends, the target can take a Magic action to exhale a 15-foot Cone. Each creature in that area makes a Dexterity saving throw, taking 3d6 damage of the chosen type on a failed save or half as much damage on a successful one.
 
-***Using a Higher-Level Spell Slot***. The damage increases by 1d6 for each spell slot level above 2.
+***Using a Higher-Level Spell Slot.*** The damage increases by 1d6 for each spell slot level above 2.
 
 ### Dream
 
@@ -1587,7 +1587,7 @@ Evocation Cantrip (Warlock)
 
 You hurl a beam of crackling energy. Make a ranged spell attack against one creature or object in range. On a hit, the target takes 1d10 Force damage.
 
-***Cantrip Upgrade***. The spell creates two beams at level 5, three beams at level 11, and four beams at level 17. You can direct the beams at the same target or at different ones. Make a separate attack roll for each beam.
+***Cantrip Upgrade.*** The spell creates two beams at level 5, three beams at level 11, and four beams at level 17. You can direct the beams at the same target or at different ones. Make a separate attack roll for each beam.
 
 ### Elementalism
 
@@ -1621,7 +1621,7 @@ Level 2 Transmutation (Bard, Cleric, Druid, Ranger, Sorcerer, Wizard)
 
 You touch a creature and choose Strength, Dexterity, Intelligence, Wisdom, or Charisma. For the duration, the target has Advantage on ability checks using the chosen ability.
 
-***Using a Higher-Level Spell Slot***. You can target one additional creature for each spell slot level above 2. You can choose a different ability for each target.
+***Using a Higher-Level Spell Slot.*** You can target one additional creature for each spell slot level above 2. You can choose a different ability for each target.
 
 ### Enlarge/Reduce
 
@@ -1653,7 +1653,7 @@ As you hit the target, grasping vines appear on it, and it makes a Strength savi
 
 While Restrained, the target takes 1d6 Piercing damage at the start of each of its turns. The target or a creature within reach of it can take an action to make a Strength (Athletics) check against your spell save DC. On a success, the spell ends.
 
-***Using a Higher-Level Spell Slot***. The damage increases by 1d6 for each spell slot level above 1.
+***Using a Higher-Level Spell Slot.*** The damage increases by 1d6 for each spell slot level above 1.
 
 ### Entangle
 
@@ -1696,7 +1696,7 @@ When the spell ends, you return to the plane you left in the spot that correspon
 
 This spell ends instantly if you cast it while you are on the Ethereal Plane or a plane that doesn't border it, such as one of the Outer Planes.
 
-***Using a Higher-Level Spell Slot***. You can target up to three willing creatures (including yourself) for each spell slot level above 7. The creatures must be within 10 feet of you when you cast the spell.
+***Using a Higher-Level Spell Slot.*** You can target up to three willing creatures (including yourself) for each spell slot level above 7. The creatures must be within 10 feet of you when you cast the spell.
 
 ### Expeditious Retreat
 
@@ -1784,7 +1784,7 @@ Level 1 Necromancy (Sorcerer, Wizard)
 
 You gain 2d4 + 4 Temporary Hit Points.
 
-***Using a Higher-Level Spell Slot***. You gain 5 additional Temporary Hit Points for each spell slot level above 1.
+***Using a Higher-Level Spell Slot.*** You gain 5 additional Temporary Hit Points for each spell slot level above 1.
 
 ### Fear
 
@@ -1848,7 +1848,7 @@ Combat. The steed is an ally to you and your allies. In combat, it shares your I
 
 Disappearance of the Steed. The steed disappears if it drops to 0 Hit Points or if you die. When it disappears, it leaves behind anything it was wearing or carrying. If you cast this spell again, you decide whether you summon the steed that disappeared or a different one.
 
-***Using a Higher-Level Spell Slot***. Use the spell slot's level for the spell's level in the stat block.
+***Using a Higher-Level Spell Slot.*** Use the spell slot's level for the spell's level in the stat block.
 
 #### Otherworldly Steed
 
@@ -1920,7 +1920,7 @@ A bright streak flashes from you to a point you choose within range and then blo
 
 Flammable objects in the area that aren't being worn or carried start burning.
 
-***Using a Higher-Level Spell Slot***. The damage increases by 1d6 for each spell slot level above 3.
+***Using a Higher-Level Spell Slot.*** The damage increases by 1d6 for each spell slot level above 3.
 
 ### Fire Bolt
 
@@ -1933,7 +1933,7 @@ Evocation Cantrip (Sorcerer, Wizard)
 
 You hurl a mote of fire at a creature or an object within range. Make a ranged spell attack against the target. On a hit, the target takes 1d10 Fire damage. A flammable object hit by this spell starts burning if it isn't being worn or carried.
 
-***Cantrip Upgrade***. The damage increases by 1d10 when you reach levels 5 (2d10), 11 (3d10), and 17 (4d10).
+***Cantrip Upgrade.*** The damage increases by 1d10 when you reach levels 5 (2d10), 11 (3d10), and 17 (4d10).
 
 ### Fire Shield
 
@@ -1978,7 +1978,7 @@ As a Magic action, you can make a melee spell attack with the fiery blade. On a 
 
 The flaming blade sheds Bright Light in a 10-foot radius and Dim Light for an additional 10 feet.
 
-***Using a Higher-Level Spell Slot***. The damage increases by 1d6 for each spell slot level above 2.
+***Using a Higher-Level Spell Slot.*** The damage increases by 1d6 for each spell slot level above 2.
 
 ### Flame Strike
 
@@ -1991,7 +1991,7 @@ Level 5 Evocation (Cleric)
 
 A vertical column of brilliant fire roars down from above. Each creature in a 10-foot-radius, 40-foot-high Cylinder centered on a point within range makes a Dexterity saving throw, taking 5d6 Fire damage and 5d6 Radiant damage on a failed save or half as much damage on a successful one.
 
-***Using a Higher-Level Spell Slot***. The Fire damage and the Radiant damage increase by 1d6 for each spell slot level above 5.
+***Using a Higher-Level Spell Slot.*** The Fire damage and the Radiant damage increase by 1d6 for each spell slot level above 5.
 
 ### Flaming Sphere
 
@@ -2008,7 +2008,7 @@ As a Bonus Action, you can move the sphere up to 30 feet, rolling it along the g
 
 When you move the sphere, you can direct it over barriers up to 5 feet tall and jump it across pits up to 10 feet wide. Flammable objects that aren't being worn or carried start burning if touched by the sphere, and it sheds Bright Light in a 20-foot radius and Dim Light for an additional 20 feet.
 
-***Using a Higher-Level Spell Slot***. The damage increases by 1d6 for each spell slot level above 2.
+***Using a Higher-Level Spell Slot.*** The damage increases by 1d6 for each spell slot level above 2.
 
 ### Flesh to Stone
 
@@ -2051,7 +2051,7 @@ Level 3 Transmutation (Sorcerer, Warlock, Wizard)
 
 You touch a willing creature. For the duration, the target gains a Fly Speed of 60 feet and can hover. When the spell ends, the target falls if it is still aloft unless it can stop the fall.
 
-***Using a Higher-Level Spell Slot***. You can target one additional creature for each spell slot level above 3.
+***Using a Higher-Level Spell Slot.*** You can target one additional creature for each spell slot level above 3.
 
 ### Fog Cloud
 
@@ -2062,9 +2062,9 @@ Level 1 Conjuration (Druid, Ranger, Sorcerer, Wizard)
 **Components:** V, S
 **Duration:** Concentration, up to 1 hour
 
-You create a 20-foot-radius Sphere of fog centered on a point within range. The Sphere is Heavily Obscured. It lasts for the duration or until a strong wind (such as one created by Gust of Wind ) disperses it.
+You create a 20-foot-radius Sphere of fog centered on a point within range. The Sphere is Heavily Obscured. It lasts for the duration or until a strong wind (such as one created by Gust of Wind) disperses it.
 
-***Using a Higher-Level Spell Slot***. The fog's radius increases by 20 feet for each spell slot level above 1.
+***Using a Higher-Level Spell Slot.*** The fog's radius increases by 20 feet for each spell slot level above 1.
 
 ### Forbiddance
 
@@ -2100,7 +2100,7 @@ When you cast the spell, any creature that is completely inside the cage's area 
 
 A creature inside the cage can't leave it by nonmagical means. If the creature tries to use teleportation or interplanar travel to leave, it must first make a Charisma saving throw. On a successful save, the creature can use that magic to exit the cage. On a failed save, the creature doesn't exit the cage and wastes the spell or effect. The cage also extends into the Ethereal Plane, blocking ethereal travel.
 
-This spell can't be dispelled by Dispel Magic .
+This spell can't be dispelled by Dispel Magic.
 
 ### Foresight
 
@@ -2126,7 +2126,7 @@ You touch a willing creature. For the duration, the target's movement is unaffec
 
 In addition, the target can spend 5 feet of movement to automatically escape from nonmagical restraints, such as manacles or a creature imposing the Grappled condition on it.
 
-***Using a Higher-Level Spell Slot***. You can target one additional creature for each spell slot level above 4.
+***Using a Higher-Level Spell Slot.*** You can target one additional creature for each spell slot level above 4.
 
 ### Freezing Sphere
 
@@ -2143,7 +2143,7 @@ If the globe strikes a body of water, it freezes the water to a depth of 6 inche
 
 You can refrain from firing the globe after completing the spell's casting. If you do so, a globe about the size of a sling bullet, cool to the touch, appears in your hand. At any time, you or a creature you give the globe to can throw the globe (to a range of 40 feet) or hurl it with a sling (to the sling's normal range). It shatters on impact, with the same effect as a normal casting of the spell. You can also set the globe down without shattering it. After 1 minute, if the globe hasn't already shattered, it explodes.
 
-***Using a Higher-Level Spell Slot***. The damage increases by 1d6 for each spell slot level above 6.
+***Using a Higher-Level Spell Slot.*** The damage increases by 1d6 for each spell slot level above 6.
 
 ### Gaseous Form
 
@@ -2160,7 +2160,7 @@ While in this form, the target's only method of movement is a Fly Speed of 10 fe
 
 The target can't talk or manipulate objects, and any objects it was carrying or holding can't be dropped, used, or otherwise interacted with. Finally, the target can't attack or cast spells.
 
-***Using a Higher-Level Spell Slot***. You can target one additional creature for each spell slot level above 3.
+***Using a Higher-Level Spell Slot.*** You can target one additional creature for each spell slot level above 3.
 
 ### Gate
 
@@ -2194,9 +2194,9 @@ While Charmed, the creature takes 5d10 Psychic damage if it acts in a manner dir
 
 You can issue any command you choose, short of an activity that would result in certain death. Should you issue a suicidal command, the spell ends.
 
-A Remove Curse , Greater Restoration , or Wish spell ends this spell.
+A Remove Curse, Greater Restoration, or Wish spell ends this spell.
 
-***Using a Higher-Level Spell Slot***. If you use a level 7 or 8 spell slot, the duration is 365 days. If you use a level 9 spell slot, the spell lasts until it is ended by one of the spells mentioned above.
+***Using a Higher-Level Spell Slot.*** If you use a level 7 or 8 spell slot, the duration is 365 days. If you use a level 9 spell slot, the spell lasts until it is ended by one of the spells mentioned above.
 
 ### Gentle Repose
 
@@ -2209,7 +2209,7 @@ Level 2 Necromancy (Cleric, Paladin, Wizard)
 
 You touch a corpse or other remains. For the duration, the target is protected from decay and can't become Undead.
 
-The spell also effectively extends the time limit on raising the target from the dead, since days spent under the influence of this spell don't count against the time limit of spells such as Raise Dead .
+The spell also effectively extends the time limit on raising the target from the dead, since days spent under the influence of this spell don't count against the time limit of spells such as Raise Dead.
 
 ### Giant Insect
 
@@ -2224,7 +2224,7 @@ You summon a giant centipede, spider, or wasp (chosen when you cast the spell). 
 
 The creature is an ally to you and your allies. In combat, the creature shares your Initiative count, but it takes its turn immediately after yours. It obeys your verbal commands (no action required by you). If you don't issue any, it takes the Dodge action and uses its movement to avoid danger.
 
-***Using a Higher-Level Spell Slot***. Use the spell slot's level for the spell's level in the stat block.
+***Using a Higher-Level Spell Slot.*** Use the spell slot's level for the spell's level in the stat block.
 
 #### Giant Insect
 
@@ -2287,7 +2287,7 @@ An immobile, shimmering barrier appears in a 10-foot Emanation around you and re
 
 Any spell of level 5 or lower cast from outside the barrier can't affect anything within it. Such a spell can target creatures and objects within the barrier, but the spell has no effect on them. Similarly, the area within the barrier is excluded from areas of effect created by such spells.
 
-***Using a Higher-Level Spell Slot***. The barrier blocks spells of 1 level higher for each spell slot level above 6.
+***Using a Higher-Level Spell Slot.*** The barrier blocks spells of 1 level higher for each spell slot level above 6.
 
 ### Glyph of Warding
 
@@ -2316,7 +2316,7 @@ Spell Glyph. You can store a prepared spell of level 3 or lower in the glyph by 
 
 When the glyph is triggered, the stored spell takes effect. If the spell has a target, it targets the creature that triggered the glyph. If the spell affects an area, the area is centered on that creature. If the spell summons Hostile creatures or creates harmful objects or traps, they appear as close as possible to the intruder and attack it. If the spell requires Concentration, it lasts until the end of its full duration.
 
-***Using a Higher-Level Spell Slot***. The damage of an explosive rune increases by 1d8 for each spell slot level above 3. If you create a spell glyph, you can store any spell of up to the same level as the spell slot you use for the Glyph of Warding .
+***Using a Higher-Level Spell Slot.*** The damage of an explosive rune increases by 1d8 for each spell slot level above 3. If you create a spell glyph, you can store any spell of up to the same level as the spell slot you use for the Glyph of Warding.
 
 ### Goodberry
 
@@ -2434,7 +2434,7 @@ Level 1 Evocation (Cleric)
 
 You hurl a bolt of light toward a creature within range. Make a ranged spell attack against the target. On a hit, it takes 4d6 Radiant damage, and the next attack roll made against it before the end of your next turn has Advantage.
 
-***Using a Higher-Level Spell Slot***. The damage increases by 1d6 for each spell slot level above 1.
+***Using a Higher-Level Spell Slot.*** The damage increases by 1d6 for each spell slot level above 1.
 
 ### Gust of Wind
 
@@ -2462,7 +2462,7 @@ Level 5 Abjuration (Cleric)
 **Components:** V, S, M (incense worth 1,000+ GP, which the spell consumes)
 **Duration:** Until dispelled
 
-You touch a point and infuse an area around it with holy or unholy power. The area can have a radius up to 60 feet, and the spell fails if the radius includes an area already under the effect of Hallow . The affected area has the following effects.
+You touch a point and infuse an area around it with holy or unholy power. The area can have a radius up to 60 feet, and the spell fails if the radius includes an area already under the effect of Hallow. The affected area has the following effects.
 
 Hallowed Ward. Choose any of these creature types: Aberration, Celestial, Elemental, Fey, Fiend, or Undead. Creatures of the chosen types can't willingly enter the area, and any creature that is possessed by or that has the Charmed or Frightened condition from such creatures isn't possessed, Charmed, or Frightened by them while in the area.
 
@@ -2529,7 +2529,7 @@ Level 6 Abjuration (Cleric, Druid)
 
 Choose a creature that you can see within range. Positive energy washes through the target, restoring 70 Hit Points. This spell also ends the Blinded, Deafened, and Poisoned conditions on the target.
 
-***Using a Higher-Level Spell Slot***. The healing increases by 10 for each spell slot level above 6.
+***Using a Higher-Level Spell Slot.*** The healing increases by 10 for each spell slot level above 6.
 
 ### Healing Word
 
@@ -2542,7 +2542,7 @@ Level 1 Abjuration (Bard, Cleric, Druid)
 
 A creature of your choice that you can see within range regains Hit Points equal to 2d4 plus your spellcasting ability modifier.
 
-***Using a Higher-Level Spell Slot***. The healing increases by 2d4 for each spell slot level above 1.
+***Using a Higher-Level Spell Slot.*** The healing increases by 2d4 for each spell slot level above 1.
 
 ### Heat Metal
 
@@ -2557,7 +2557,7 @@ Choose a manufactured metal object, such as a metal weapon or a suit of Heavy or
 
 If a creature is holding or wearing the object and takes the damage from it, the creature must succeed on a Constitution saving throw or drop the object if it can. If it doesn't drop the object, it has Disadvantage on attack rolls and ability checks until the start of your next turn.
 
-***Using a Higher-Level Spell Slot***. The damage increases by 1d8 for each spell slot level above 2.
+***Using a Higher-Level Spell Slot.*** The damage increases by 1d8 for each spell slot level above 2.
 
 ### Hellish Rebuke
 
@@ -2570,7 +2570,7 @@ Level 1 Evocation (Warlock)
 
 The creature that damaged you is momentarily surrounded by green flames. It makes a Dexterity saving throw, taking 2d10 Fire damage on a failed save or half as much damage on a successful one.
 
-***Using a Higher-Level Spell Slot***. The damage increases by 1d10 for each spell slot level above 1.
+***Using a Higher-Level Spell Slot.*** The damage increases by 1d10 for each spell slot level above 1.
 
 ### Heroes' Feast
 
@@ -2596,7 +2596,7 @@ Level 1 Enchantment (Bard, Paladin)
 
 A willing creature you touch is imbued with bravery. Until the spell ends, the creature is immune to the Frightened condition and gains Temporary Hit Points equal to your spellcasting ability modifier at the start of each of its turns.
 
-***Using a Higher-Level Spell Slot***. You can target one additional creature for each spell slot level above 1.
+***Using a Higher-Level Spell Slot.*** You can target one additional creature for each spell slot level above 1.
 
 ### Hex
 
@@ -2611,7 +2611,7 @@ You place a curse on a creature that you can see within range. Until the spell e
 
 If the target drops to 0 Hit Points before this spell ends, you can take a Bonus Action on a later turn to curse a new creature.
 
-***Using a Higher-Level Spell Slot***. Your Concentration can last longer with a spell slot of level 2 (up to 4 hours), 3-4 (up to 8 hours), or 5+ (24 hours).
+***Using a Higher-Level Spell Slot.*** Your Concentration can last longer with a spell slot of level 2 (up to 4 hours), 3-4 (up to 8 hours), or 5+ (24 hours).
 
 ### Hideous Laughter
 
@@ -2626,7 +2626,7 @@ One creature of your choice that you can see within range makes a Wisdom saving 
 
 At the end of each of its turns and each time it takes damage, it makes another Wisdom saving throw. The target has Advantage on the save if the save is triggered by damage. On a successful save, the spell ends.
 
-***Using a Higher-Level Spell Slot***. You can target one additional creature for each spell slot level above 1.
+***Using a Higher-Level Spell Slot.*** You can target one additional creature for each spell slot level above 1.
 
 ### Hold Monster
 
@@ -2639,7 +2639,7 @@ Level 5 Enchantment (Bard, Sorcerer, Warlock, Wizard)
 
 Choose a creature that you can see within range. The target must succeed on a Wisdom saving throw or have the Paralyzed condition for the duration. At the end of each of its turns, the target repeats the save, ending the spell on itself on a success.
 
-***Using a Higher-Level Spell Slot***. You can target one additional creature for each spell slot level above 5.
+***Using a Higher-Level Spell Slot.*** You can target one additional creature for each spell slot level above 5.
 
 ### Hold Person
 
@@ -2652,7 +2652,7 @@ Level 2 Enchantment (Bard, Cleric, Druid, Sorcerer, Warlock, Wizard)
 
 Choose a Humanoid that you can see within range. The target must succeed on a Wisdom saving throw or have the Paralyzed condition for the duration. At the end of each of its turns, the target repeats the save, ending the spell on itself on a success.
 
-***Using a Higher-Level Spell Slot***. You can target one additional Humanoid for each spell slot level above 2.
+***Using a Higher-Level Spell Slot.*** You can target one additional Humanoid for each spell slot level above 2.
 
 ### Holy Aura
 
@@ -2678,7 +2678,7 @@ You magically mark one creature you can see within range as your quarry. Until t
 
 If the target drops to 0 Hit Points before this spell ends, you can take a Bonus Action to move the mark to a new creature you can see within range.
 
-***Using a Higher-Level Spell Slot***. Your Concentration can last longer with a spell slot of level 3-4 (up to 8 hours) or 5+ (up to 24 hours).
+***Using a Higher-Level Spell Slot.*** Your Concentration can last longer with a spell slot of level 3-4 (up to 8 hours) or 5+ (up to 24 hours).
 
 ### Hypnotic Pattern
 
@@ -2704,7 +2704,7 @@ Level 1 Conjuration (Druid, Sorcerer, Wizard)
 
 You create a shard of ice and fling it at one creature within range. Make a ranged spell attack against the target. On a hit, the target takes 1d10 Piercing damage. Hit or miss, the shard then explodes. The target and each creature within 5 feet of it must succeed on a Dexterity saving throw or take 2d6 Cold damage.
 
-***Using a Higher-Level Spell Slot***. The Cold damage increases by 1d6 for each spell slot level above 1.
+***Using a Higher-Level Spell Slot.*** The Cold damage increases by 1d6 for each spell slot level above 1.
 
 ### Ice Storm
 
@@ -2719,7 +2719,7 @@ Hail falls in a 20-foot-radius, 40-foot-high Cylinder centered on a point within
 
 Hailstones turn ground in the Cylinder into Difficult Terrain until the end of your next turn.
 
-***Using a Higher-Level Spell Slot***. The Bludgeoning damage increases by 1d10 for each spell slot level above 4.
+***Using a Higher-Level Spell Slot.*** The Bludgeoning damage increases by 1d10 for each spell slot level above 4.
 
 ### Identify
 
@@ -2781,7 +2781,7 @@ Level 8 Conjuration (Druid, Sorcerer, Wizard)
 **Components:** V, S
 **Duration:** Concentration, up to 1 minute
 
-A swirling cloud of embers and smoke fills a 20-foot-radius Sphere centered on a point within range. The cloud's area is Heavily Obscured. It lasts for the duration or until a strong wind (like that created by Gust of Wind ) disperses it.
+A swirling cloud of embers and smoke fills a 20-foot-radius Sphere centered on a point within range. The cloud's area is Heavily Obscured. It lasts for the duration or until a strong wind (like that created by Gust of Wind) disperses it.
 
 When the cloud appears, each creature in it makes a Dexterity saving throw, taking 10d8 Fire damage on a failed save or half as much damage on a successful one. A creature must also make this save when the Sphere moves into its space and when it enters the Sphere or ends its turn there. A creature makes this save only once per turn.
 
@@ -2798,7 +2798,7 @@ Level 1 Necromancy (Cleric)
 
 A creature you touch makes a Constitution saving throw, taking 2d10 Necrotic damage on a failed save or half as much damage on a successful one.
 
-***Using a Higher-Level Spell Slot***. The damage increases by 1d10 for each spell slot level above 1.
+***Using a Higher-Level Spell Slot.*** The damage increases by 1d10 for each spell slot level above 1.
 
 ### Insect Plague
 
@@ -2813,7 +2813,7 @@ Swarming locusts fill a 20-foot-radius Sphere centered on a point you choose wit
 
 When the swarm appears, each creature in it makes a Constitution saving throw, taking 4d10 Piercing damage on a failed save or half as much damage on a successful one. A creature also makes this save when it enters the spell's area for the first time on a turn or ends its turn there. A creature makes this save only once per turn.
 
-***Using a Higher-Level Spell Slot***. The damage increases by 1d10 for each spell slot level above 5.
+***Using a Higher-Level Spell Slot.*** The damage increases by 1d10 for each spell slot level above 5.
 
 ### Instant Summons
 
@@ -2854,7 +2854,7 @@ Level 2 Illusion (Bard, Sorcerer, Warlock, Wizard)
 
 A creature you touch has the Invisible condition until the spell ends. The spell ends early immediately after the target makes an attack roll, deals damage, or casts a spell.
 
-***Using a Higher-Level Spell Slot***. You can target one additional creature for each spell slot level above 2.
+***Using a Higher-Level Spell Slot.*** You can target one additional creature for each spell slot level above 2.
 
 ### Jump
 
@@ -2867,7 +2867,7 @@ Level 1 Transmutation (Druid, Ranger, Sorcerer, Wizard)
 
 You touch a willing creature. Once on each of its turns until the spell ends, that creature can jump up to 30 feet by spending 10 feet of movement.
 
-***Using a Higher-Level Spell Slot***. You can target one additional creature for each spell slot level above 1.
+***Using a Higher-Level Spell Slot.*** You can target one additional creature for each spell slot level above 1.
 
 ### Knock
 
@@ -2882,7 +2882,7 @@ Choose an object that you can see within range. The object can be a door, a box,
 
 A target that is held shut by a mundane lock or that is stuck or barred becomes unlocked, unstuck, or unbarred. If the object has multiple locks, only one of them is unlocked.
 
-If the target is held shut by Arcane Lock , that spell is suppressed for 10 minutes, during which time the target can be opened and closed.
+If the target is held shut by Arcane Lock, that spell is suppressed for 10 minutes, during which time the target can be opened and closed.
 
 When you cast the spell, a loud knock, audible up to 300 feet away, emanates from the target.
 
@@ -2951,7 +2951,7 @@ Level 3 Evocation (Sorcerer, Wizard)
 
 A stroke of lightning forming a 100-foot-long, 5-foot-wide Line blasts out from you in a direction you choose. Each creature in the Line makes a Dexterity saving throw, taking 8d6 Lightning damage on a failed save or half as much damage on a successful one.
 
-***Using a Higher-Level Spell Slot***. The damage increases by 1d6 for each spell slot level above 3.
+***Using a Higher-Level Spell Slot.*** The damage increases by 1d6 for each spell slot level above 3.
 
 ### Locate Animals or Plants
 
@@ -3005,7 +3005,7 @@ Level 1 Transmutation (Bard, Druid, Ranger, Wizard)
 
 You touch a creature. The target's Speed increases by 10 feet until the spell ends.
 
-***Using a Higher-Level Spell Slot***. You can target one additional creature for each spell slot level above 1.
+***Using a Higher-Level Spell Slot.*** You can target one additional creature for each spell slot level above 1.
 
 ### Mage Armor
 
@@ -3055,7 +3055,7 @@ Choose one or more of the following types of creatures: Celestials, Elementals, 
 
 Each time you cast this spell, you can cause its magic to operate in the reverse direction, preventing a creature of the specified type from leaving the Cylinder and protecting targets outside it.
 
-***Using a Higher-Level Spell Slot***. The duration increases by 1 hour for each spell slot level above 3.
+***Using a Higher-Level Spell Slot.*** The duration increases by 1 hour for each spell slot level above 3.
 
 ### Magic Jar
 
@@ -3091,7 +3091,7 @@ Level 1 Evocation (Sorcerer, Wizard)
 
 You create three glowing darts of magical force. Each dart strikes a creature of your choice that you can see within range. A dart deals 1d4 + 1 Force damage to its target. The darts all strike simultaneously, and you can direct them to hit one creature or several.
 
-***Using a Higher-Level Spell Slot***. The spell creates one more dart for each spell slot level above 1.
+***Using a Higher-Level Spell Slot.*** The spell creates one more dart for each spell slot level above 1.
 
 ### Magic Mouth
 
@@ -3119,7 +3119,7 @@ Level 2 Transmutation (Paladin, Ranger, Sorcerer, Wizard)
 
 You touch a nonmagical weapon. Until the spell ends, that weapon becomes a magic weapon with a +1 bonus to attack rolls and damage rolls. The spell ends early if you cast it again.
 
-***Using a Higher-Level Spell Slot***. The bonus increases to +2 with a level 3-5 spell slot. The bonus increases to +3 with a level 6+ spell slot.
+***Using a Higher-Level Spell Slot.*** The bonus increases to +2 with a level 3-5 spell slot. The bonus increases to +3 with a level 6+ spell slot.
 
 ### Magnificent Mansion
 
@@ -3155,7 +3155,7 @@ If you are within range of the illusion, you can take a Magic action to cause th
 
 Physical interaction with the image reveals it to be an illusion, for things can pass through it. A creature that takes a Study action to examine the image can determine that it is an illusion with a successful Intelligence (Investigation) check against your spell save DC. If a creature discerns the illusion for what it is, the creature can see through the image, and its other sensory qualities become faint to the creature.
 
-***Using a Higher-Level Spell Slot***. The spell lasts until dispelled, without requiring Concentration, if cast with a level 4+ spell slot.
+***Using a Higher-Level Spell Slot.*** The spell lasts until dispelled, without requiring Concentration, if cast with a level 4+ spell slot.
 
 ### Mass Cure Wounds
 
@@ -3168,7 +3168,7 @@ Level 5 Abjuration (Bard, Cleric, Druid)
 
 A wave of healing energy washes out from a point you can see within range. Choose up to six creatures in a 30-foot-radius Sphere centered on that point. Each target regains Hit Points equal to 5d8 plus your spellcasting ability modifier.
 
-***Using a Higher-Level Spell Slot***. The healing increases by 1d8 for each spell slot level above 5.
+***Using a Higher-Level Spell Slot.*** The healing increases by 1d8 for each spell slot level above 5.
 
 ### Mass Heal
 
@@ -3192,7 +3192,7 @@ Level 3 Abjuration (Bard, Cleric)
 
 Up to six creatures of your choice that you can see within range regain Hit Points equal to 2d4 plus your spellcasting ability modifier.
 
-***Using a Higher-Level Spell Slot***. The healing increases by 1d4 for each spell slot level above 3.
+***Using a Higher-Level Spell Slot.*** The healing increases by 1d4 for each spell slot level above 3.
 
 ### Mass Suggestion
 
@@ -3207,7 +3207,7 @@ You suggest a course of activity-described in no more than 25 words-to twelve or
 
 Each target must succeed on a Wisdom saving throw or have the Charmed condition for the duration or until you or your allies deal damage to the target. Each Charmed target pursues the suggestion to the best of its ability. The suggested activity can continue for the entire duration, but if the suggested activity can be completed in a shorter time, the spell ends for a target upon completing it.
 
-***Using a Higher-Level Spell Slot***. The duration is longer with a spell slot of level 7 (10 days), 8 (30 days), or 9 (366 days).
+***Using a Higher-Level Spell Slot.*** The duration is longer with a spell slot of level 7 (10 days), 8 (30 days), or 9 (366 days).
 
 ### Maze
 
@@ -3300,7 +3300,7 @@ Level 2 Divination (Sorcerer, Warlock, Wizard)
 
 You drive a spike of psionic energy into the mind of one creature you can see within range. The target makes a Wisdom saving throw, taking 3d8 Psychic damage on a failed save or half as much damage on a successful one. On a failed save, you also always know the target's location until the spell ends, but only while the two of you are on the same plane of existence. While you have this knowledge, the target can't become hidden from you, and if it has the Invisible condition, it gains no benefit from that condition against you.
 
-***Using a Higher-Level Spell Slot***. The damage increases by 1d8 for each spell slot level above 2.
+***Using a Higher-Level Spell Slot.*** The damage increases by 1d8 for each spell slot level above 2.
 
 ### Minor Illusion
 
@@ -3396,7 +3396,7 @@ A modified memory doesn't necessarily affect how a creature behaves, particularl
 
 A Remove Curse or Greater Restoration spell cast on the target restores the creature's true memory.
 
-***Using a Higher-Level Spell Slot***. You can alter the target's memories of an event that took place up to 7 days ago (level 6 spell slot), 30 days ago (level 7 spell slot), 365 days ago (level 8 spell slot), or any time in the creature's past (level 9 spell slot).
+***Using a Higher-Level Spell Slot.*** You can alter the target's memories of an event that took place up to 7 days ago (level 6 spell slot), 30 days ago (level 7 spell slot), 365 days ago (level 8 spell slot), or any time in the creature's past (level 9 spell slot).
 
 ### Moonbeam
 
@@ -3411,7 +3411,7 @@ A silvery beam of pale light shines down in a 5-foot-radius, 40-foot-high Cylind
 
 When the Cylinder appears, each creature in it makes a Constitution saving throw. On a failed save, a creature takes 2d10 Radiant damage, and if the creature is shape-shifted (as a result of the Polymorph spell, for example), it reverts to its true form and can't shape-shift until it leaves the Cylinder. On a successful save, a creature takes half as much damage only. A creature also makes this save when the spell's area moves into its space and when it enters the spell's area or ends its turn there. A creature makes this save only once per turn.
 
-***Using a Higher-Level Spell Slot***. The damage increases by 1d10 for each spell slot level above 2.
+***Using a Higher-Level Spell Slot.*** The damage increases by 1d10 for each spell slot level above 2.
 
 ### Move Earth
 
@@ -3583,7 +3583,7 @@ Necromancy Cantrip (Druid, Sorcerer, Warlock, Wizard)
 
 You spray toxic mist at a creature within range. Make a ranged spell attack against the target. On a hit, the target takes 1d12 Poison damage.
 
-***Cantrip Upgrade***. The damage increases by 1d12 when you reach levels 5 (2d12), 11 (3d12), and 17 (4d12).
+***Cantrip Upgrade.*** The damage increases by 1d12 when you reach levels 5 (2d12), 11 (3d12), and 17 (4d12).
 
 ### Polymorph
 
@@ -3684,7 +3684,7 @@ Level 7 Evocation (Bard, Sorcerer, Wizard)
 
 Eight rays of light flash from you in a 60-foot Cone. Each creature in the Cone makes a Dexterity saving throw. For each target, roll 1d8 to determine which color ray affects it, consulting the Prismatic Rays table.
 
-#### Prismatic Rays
+**Prismatic Rays**
 
 | 1d8 | Ray |
 |-----|-----|
@@ -3714,7 +3714,7 @@ The wall consists of seven layers, each with a different color. When a creature 
 
 The wall, which has AC 10, can be destroyed one layer at a time, in order from red to violet, by means specific to each layer. If a layer is destroyed, it is gone for the duration. Antimagic Field has no effect on the wall, and Dispel Magic can affect only the violet layer.
 
-#### Prismatic Layers
+**Prismatic Layers**
 
 | Order | Effects |
 |-------|---------|
@@ -3763,7 +3763,7 @@ A flickering flame appears in your hand and remains there for the duration. Whil
 
 Until the spell ends, you can take a Magic action to hurl fire at a creature or an object within 60 feet of you. Make a ranged spell attack. On a hit, the target takes 1d8 Fire damage.
 
-***Cantrip Upgrade***. The damage increases by 1d8 when you reach levels 5 (2d8), 11 (3d8), and 17 (4d8).
+***Cantrip Upgrade.*** The damage increases by 1d8 when you reach levels 5 (2d8), 11 (3d8), and 17 (4d8).
 
 ### Programmed Illusion
 
@@ -3882,7 +3882,7 @@ Evocation Cantrip (Sorcerer, Wizard)
 
 A frigid beam of blue-white light streaks toward a creature within range. Make a ranged spell attack against the target. On a hit, it takes 1d8 Cold damage, and its Speed is reduced by 10 feet until the start of your next turn.
 
-***Cantrip Upgrade***. The damage increases by 1d8 when you reach levels 5 (2d8), 11 (3d8), and 17 (4d8).
+***Cantrip Upgrade.*** The damage increases by 1d8 when you reach levels 5 (2d8), 11 (3d8), and 17 (4d8).
 
 ### Regenerate
 
@@ -4038,7 +4038,7 @@ Evocation Cantrip (Cleric)
 
 Flame-like radiance descends on a creature that you can see within range. The target must succeed on a Dexterity saving throw or take 1d8 Radiant damage. The target gains no benefit from Half Cover or Three-Quarters Cover for this save.
 
-***Cantrip Upgrade***. The damage increases by 1d8 when you reach levels 5 (2d8), 11 (3d8), and 17 (4d8).
+***Cantrip Upgrade.*** The damage increases by 1d8 when you reach levels 5 (2d8), 11 (3d8), and 17 (4d8).
 
 ### Sanctuary
 
@@ -4246,7 +4246,7 @@ A Club or Quarterstaff you are holding is imbued with nature's power. For the du
 
 The spell ends early if you cast it again or if you let go of the weapon.
 
-***Cantrip Upgrade***. The damage die changes when you reach levels 5 (d10), 11 (d12), and 17 (2d6).
+***Cantrip Upgrade.*** The damage die changes when you reach levels 5 (d10), 11 (d12), and 17 (2d6).
 
 ### Shining Smite
 
@@ -4272,7 +4272,7 @@ Evocation Cantrip (Sorcerer, Wizard)
 
 Lightning springs from you to a creature that you try to touch. Make a melee spell attack against the target. On a hit, the target takes 1d8 Lightning damage, and it can't make Opportunity Attacks until the start of its next turn.
 
-***Cantrip Upgrade***. The damage increases by 1d8 when you reach levels 5 (2d8), 11 (3d8), and 17 (4d8).
+***Cantrip Upgrade.*** The damage increases by 1d8 when you reach levels 5 (2d8), 11 (3d8), and 17 (4d8).
 
 ### Silence
 
@@ -4371,7 +4371,7 @@ You cast sorcerous energy at one creature or object within range. Make a ranged 
 
 If you roll an 8 on a d8 for this spell, you can roll another d8, and add it to the damage. When you cast this spell, the maximum number of these d8s you can add to the spell's damage equals your spellcasting ability modifier.
 
-***Cantrip Upgrade***. The damage increases by 1d8 when you reach levels 5 (2d8), 11 (3d8), and 17 (4d8).
+***Cantrip Upgrade.*** The damage increases by 1d8 when you reach levels 5 (2d8), 11 (3d8), and 17 (4d8).
 
 ### Spare the Dying
 
@@ -4384,7 +4384,7 @@ Necromancy Cantrip (Cleric, Druid)
 
 Choose a creature within range that has 0 Hit Points and isn't dead. The creature becomes Stable.
 
-***Cantrip Upgrade***. The range doubles when you reach levels 5 (30 feet), 11 (60 feet), and 17 (120 feet).
+***Cantrip Upgrade.*** The range doubles when you reach levels 5 (30 feet), 11 (60 feet), and 17 (120 feet).
 
 ### Speak with Animals
 
@@ -4496,7 +4496,7 @@ Evocation Cantrip (Bard, Druid)
 
 You launch a mote of light at one creature or object within range. Make a ranged spell attack against the target. On a hit, the target takes 1d8 Radiant damage, and until the end of your next turn, it emits Dim Light in a 10-foot radius and can't benefit from the Invisible condition.
 
-***Cantrip Upgrade***. The damage increases by 1d8 when you reach levels 5 (2d8), 11 (3d8), and 17 (4d8).
+***Cantrip Upgrade.*** The damage increases by 1d8 when you reach levels 5 (2d8), 11 (3d8), and 17 (4d8).
 
 ### Stinking Cloud
 
@@ -4507,7 +4507,7 @@ Level 3 Conjuration (Bard, Sorcerer, Wizard)
 **Components:** V, S, M (a rotten egg)
 **Duration:** Concentration, up to 1 minute
 
-You create a 20-foot-radius Sphere of yellow, nauseating gas centered on a point within range. The cloud is Heavily Obscured. The cloud lingers in the air for the duration or until a strong wind (such as the one created by Gust of Wind ) disperses it.
+You create a 20-foot-radius Sphere of yellow, nauseating gas centered on a point within range. The cloud is Heavily Obscured. The cloud lingers in the air for the duration or until a strong wind (such as the one created by Gust of Wind) disperses it.
 
 Each creature that starts its turn in the Sphere must succeed on a Constitution saving throw or have the Poisoned condition until the end of the current turn. While Poisoned in this way, the creature can't take an action or a Bonus Action.
 
@@ -4726,7 +4726,7 @@ This spell instantly transports you and up to eight willing creatures that you c
 
 The destination you choose must be known to you, and it must be on the same plane of existence as you. Your familiarity with the destination determines whether you arrive there successfully. The GM rolls 1d100 and consults the Teleportation Outcome table and the explanations after it.
 
-#### Teleportation Outcome
+**Teleportation Outcome**
 
 | Familiarity              | Mishap   | Similar Area   | Off Target   | On Target   |
 |--------------------------|----------|----------------|--------------|-------------|
@@ -4807,7 +4807,7 @@ You unleash a wave of thunderous energy. Each creature in a 15-foot Cube origina
 
 In addition, unsecured objects that are entirely within the Cube are pushed 10 feet away from you, and a thunderous boom is audible within 300 feet.
 
-***Using a Higher-Level Spell Slot***. The damage increases by 1d8 for each spell slot level above 1.
+***Using a Higher-Level Spell Slot.*** The damage increases by 1d8 for each spell slot level above 1.
 
 ### Time Stop
 
@@ -4938,7 +4938,7 @@ Divination Cantrip (Bard, Sorcerer, Warlock, Wizard)
 
 Guided by a flash of magical insight, you make one attack with the weapon used in the spell's casting. The attack uses your spellcasting ability for the attack and damage rolls instead of using Strength or Dexterity. If the attack deals damage, it can be Radiant damage or the weapon's normal damage type (your choice).
 
-***Cantrip Upgrade***. Whether you deal Radiant damage or the weapon's normal damage type, the attack deals extra Radiant damage when you reach levels 5 (1d6), 11 (2d6), and 17 (3d6).
+***Cantrip Upgrade.*** Whether you deal Radiant damage or the weapon's normal damage type, the attack deals extra Radiant damage when you reach levels 5 (1d6), 11 (2d6), and 17 (3d6).
 
 ### Tsunami
 
@@ -4985,7 +4985,7 @@ The touch of your shadow-wreathed hand can siphon life force from others to heal
 
 Until the spell ends, you can make the attack again on each of your turns as a Magic action, targeting the same creature or a different one.
 
-***Using a Higher-Level Spell Slot***. The damage increases by 1d6 for each spell slot level above 3.
+***Using a Higher-Level Spell Slot.*** The damage increases by 1d6 for each spell slot level above 3.
 
 ### Vicious Mockery
 
@@ -4998,7 +4998,7 @@ Enchantment Cantrip (Bard)
 
 You unleash a string of insults laced with subtle enchantments at one creature you can see or hear within range. The target must succeed on a Wisdom saving throw or take 1d6 Psychic damage and have Disadvantage on the next attack roll it makes before the end of its next turn.
 
-***Cantrip Upgrade***. The damage increases by 1d6 when you reach levels 5 (2d6), 11 (3d6), and 17 (4d6).
+***Cantrip Upgrade.*** The damage increases by 1d6 when you reach levels 5 (2d6), 11 (3d6), and 17 (4d6).
 
 ### Vitriolic Sphere
 
@@ -5011,7 +5011,7 @@ Level 4 Evocation (Sorcerer, Wizard)
 
 You point at a location within range, and a glowing, 1-foot-diameter ball of acid streaks there and explodes in a 20-foot-radius Sphere. Each creature in that area makes a Dexterity saving throw. On a failed save, a creature takes 10d4 Acid damage and another 5d4 Acid damage at the end of its next turn. On a successful save, a creature takes half the initial damage only.
 
-***Using a Higher-Level Spell Slot***. The initial damage increases by 2d4 for each spell slot level above 4.
+***Using a Higher-Level Spell Slot.*** The initial damage increases by 2d4 for each spell slot level above 4.
 
 ### Wall of Fire
 
@@ -5028,7 +5028,7 @@ When the wall appears, each creature in its area makes a Dexterity saving throw,
 
 One side of the wall, selected by you when you cast this spell, deals 5d8 Fire damage to each creature that ends its turn within 10 feet of that side or inside the wall. A creature takes the same damage when it enters the wall for the first time on a turn or ends its turn there. The other side of the wall deals no damage.
 
-***Using a Higher-Level Spell Slot***. The damage increases by 1d8 for each spell slot level above 4.
+***Using a Higher-Level Spell Slot.*** The damage increases by 1d8 for each spell slot level above 4.
 
 ### Wall of Force
 
@@ -5060,7 +5060,7 @@ The wall is an object that can be damaged and thus breached. It has AC 12 and 30
 
 A creature moving through the sheet of frigid air for the first time on a turn makes a Constitution saving throw, taking 5d6 Cold damage on a failed save or half as much damage on a successful one.
 
-***Using a Higher-Level Spell Slot***. The damage the wall deals when it appears increases by 2d6 and the damage from passing through the sheet of frigid air increases by 1d6 for each spell slot level above 6.
+***Using a Higher-Level Spell Slot.*** The damage the wall deals when it appears increases by 2d6 and the damage from passing through the sheet of frigid air increases by 1d6 for each spell slot level above 6.
 
 ### Wall of Stone
 
@@ -5098,7 +5098,7 @@ When the wall appears, each creature in its area makes a Dexterity saving throw,
 
 A creature can move through the wall, albeit slowly and painfully. For every 1 foot a creature moves through the wall, it must spend 4 feet of movement. Furthermore, the first time a creature enters a space in the wall on a turn or ends its turn there, the creature makes a Dexterity saving throw, taking 7d8 Slashing damage on a failed save or half as much damage on a successful one. A creature makes this save only once per turn.
 
-***Using a Higher-Level Spell Slot***. Both types of damage increase by 1d8 for each spell slot level above 6.
+***Using a Higher-Level Spell Slot.*** Both types of damage increase by 1d8 for each spell slot level above 6.
 
 ### Warding Bond
 
@@ -5248,4 +5248,4 @@ Level 2 Enchantment (Bard, Cleric, Paladin)
 
 You create a magical zone that guards against deception in a 15-foot-radius Sphere centered on a point within range. Until the spell ends, a creature that enters the spell's area for the first time on a turn or starts its turn there makes a Charisma saving throw. On a failed save, a creature can't speak a deliberate lie while in the radius. You know whether a creature succeeds or fails on this save.
 
-An affected creature is aware of the spell and can avoid answering questions to which it would normally respond with a lie. Such a creature can be evasive yet must be truthful.
+An affected creature is aware of the spell and can avoid answering questions to which it would normally respond with a lie. Such a creature can be evasive yet must be truthful
