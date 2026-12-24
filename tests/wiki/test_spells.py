@@ -1,4 +1,5 @@
 import re
+from collections import Counter
 from pathlib import Path
 
 import pytest
@@ -59,8 +60,6 @@ def test_slugs(name, slug):
 KNOWN_FIELD_CONFLICTS = {
     ("Flaming Sphere", "Druid"), ("Flaming Sphere", "Sorcerer"),
     ("Flaming Sphere", "Wizard"),
-    ("Magic Weapon", "Paladin"), ("Magic Weapon", "Ranger"),
-    ("Magic Weapon", "Sorcerer"), ("Magic Weapon", "Wizard"),
     ("Poison Spray", "Warlock"),
 }  # fmt: skip
 KNOWN_MISSING_FROM_LISTS = {
@@ -98,3 +97,41 @@ def test_stat_blocks_start_at_h2_and_keep_line_breaks():
 def test_unexpected_layout_is_rejected():
     with pytest.raises(ValueError, match="unexpected spell layout"):
         parse_spell("Broken", "Level 2 Evocation (Wizard)\n\nNo fields.")
+
+
+def test_counts_match_the_srd():
+    levels = Counter(spell.level for spell in SPELLS)
+    assert [levels[n] for n in range(10)] == [27, 57, 57, 42, 34, 38, 31, 20, 17, 16]
+    assert sum(spell.ritual for spell in SPELLS) == 29
+    assert sum(spell.concentration for spell in SPELLS) == 133
+
+
+def test_magic_weapon_matches_the_srd_pdf():
+    spell = BY_SLUG["magic-weapon"]
+    assert (spell.components, spell.material) == (["V", "S"], None)
+    assert (spell.duration, spell.concentration) == ("1 hour", False)
+
+
+def test_telekinesis_stops_where_the_srd_stops():
+    assert BY_SLUG["telekinesis"].body.endswith("such as manipulating a simple tool.")
+
+
+@pytest.mark.parametrize(
+    ("slug", "text"),
+    [
+        ("find-steed", "**AC** 10 + 1 per spell level  \n**HP** 5 + 10 per spell level"),
+        ("find-steed", "\n### Bonus Actions\n"),
+        ("animate-objects", "**AC** 15  \n**HP** 10 (Medium or smaller)"),
+        ("animate-objects", "\n### Actions\n"),
+        ("alter-self", "\n***Aquatic Adaptation.*** You sprout gills"),
+        ("alarm", "\n- **Audible Alarm.** "),
+        ("enlarge-reduce", "one category—from Medium to Large"),
+    ],
+)
+def test_corrected_text(slug, text):
+    assert text in BY_SLUG[slug].body
+
+
+def test_no_body_has_deep_headings_or_split_sentences():
+    for spell in SPELLS:
+        assert not re.search(r"^####|\n\n[a-z]", spell.body, re.MULTILINE), spell.name
