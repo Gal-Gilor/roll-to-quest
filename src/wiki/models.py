@@ -17,6 +17,7 @@ from pydantic import model_validator
 from pydantic.alias_generators import to_camel
 
 from src.extraction.enums import CreatureType
+from src.extraction.enums import SchoolOfMagic
 
 MonsterSize = Literal[
     "Tiny", "Small", "Medium", "Large", "Huge", "Gargantuan", "Medium or Small"
@@ -41,6 +42,12 @@ ChallengeRating = Literal[
     "11", "12", "13", "14", "15", "16", "17", "18", "19", "20",
     "21", "22", "23", "24", "25", "26", "27", "28", "29", "30",
 ]  # fmt: skip
+
+SpellClass = Literal[
+    "Bard", "Cleric", "Druid", "Paladin", "Ranger", "Sorcerer", "Warlock", "Wizard"
+]  # fmt: skip
+
+SpellComponent = Literal["V", "S", "M"]
 
 AbilityScore = Annotated[int, Field(ge=1, le=30)]
 SaveBonus = Annotated[int, Field(ge=-5, le=20)]
@@ -196,4 +203,53 @@ class WikiMonster(_WikiModel):
             modifier = (getattr(self, field) - 10) // 2
             if getattr(self.saves, field) < modifier:
                 raise ValueError(f"{field} save is below its ability modifier")
+        return self
+
+
+class WikiSpell(_WikiModel):
+    """One SRD 5.2 spell, shaped as the Wiki's `Spell` record.
+
+    Parsed directly from the source (src/wiki/spells.py), so there is no model prompt
+    to describe. `ritual` and `concentration` are derived from the printed lines.
+    """
+
+    name: str = Field(min_length=1)
+    level: int = Field(ge=0, le=9, description="0 for cantrips.")
+    school: SchoolOfMagic
+    classes: list[SpellClass] = Field(min_length=1)
+    casting_time: str = Field(
+        min_length=1, description="As printed, e.g. 'Action or Ritual'."
+    )
+    range: str = Field(min_length=1, description="As printed, e.g. '90 feet'.")
+    components: list[SpellComponent] = Field(min_length=1)
+    material: str | None = Field(
+        description="The text in parentheses after M, or null when there is no M."
+    )
+    duration: str = Field(
+        min_length=1, description="As printed, e.g. 'Concentration, up to 1 hour'."
+    )
+    body: str = Field(
+        min_length=1,
+        description="Markdown of the description. A stat block's name is an H2.",
+    )
+
+    @computed_field
+    @property
+    def slug(self) -> str:
+        return slugify(self.name)
+
+    @computed_field
+    @property
+    def ritual(self) -> bool:
+        return self.casting_time.endswith(" or Ritual")
+
+    @computed_field
+    @property
+    def concentration(self) -> bool:
+        return self.duration.startswith("Concentration")
+
+    @model_validator(mode="after")
+    def material_matches_components(self) -> "WikiSpell":
+        if ("M" in self.components) != bool(self.material):
+            raise ValueError("material must be set exactly when components include M")
         return self
